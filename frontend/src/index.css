@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* Custom theme overrides */
+:root {
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+}
+
+/* Ant Design overrides for premium feel in admin views */
+.ant-table {
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+
+.ant-table-thead > tr > th {
+  background: #f1f5f9 !important;
+  font-weight: 600 !important;
+}
+
+.ant-btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4) !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3) !important;
+}
+
+.ant-btn-primary:hover {
+  background: linear-gradient(135deg, #2563eb, #0891b2) !important;
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4) !important;
+}
+
+/* Markdown preview styles */
+.markdown-preview h1 { font-size: 2.25em; font-weight: 800; margin: 1.5em 0 0.6em; color: #0f172a; }
+.markdown-preview h2 { font-size: 1.75em; font-weight: 700; margin: 1.4em 0 0.6em; color: #1e293b; }
+.markdown-preview h3 { font-size: 1.4em; font-weight: 600; margin: 1.3em 0 0.6em; color: #334155; }
+.markdown-preview p { margin: 0.8em 0; line-height: 1.85; color: #475569; }
+.markdown-preview ul, .markdown-preview ol { padding-left: 1.8em; margin: 0.8em 0; color: #475569; }
+.markdown-preview li { margin: 0.4em 0; line-height: 1.7; }
+.markdown-preview blockquote { border-left: 4px solid #3b82f6; padding-left: 1.25em; margin: 1.5em 0; color: #64748b; font-style: italic; }
+.markdown-preview code { background: #f1f5f9; padding: 3px 6px; border-radius: 6px; font-size: 0.9em; font-family: monospace; color: #0f172a; }
+.markdown-preview pre { background: #0f172a; color: #e2e8f0; padding: 1.25em; border-radius: 12px; overflow-x: auto; margin: 1.5em 0; }
+.markdown-preview pre code { background: none; padding: 0; color: inherit; font-size: 0.85em; }
+.markdown-preview img { max-width: 100%; border-radius: 12px; margin: 1.5em auto; display: block; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+.markdown-preview a { color: #3b82f6; text-decoration: none; font-weight: 600; }
+.markdown-preview a:hover { text-decoration: underline; }
+.markdown-preview hr { border: 0; border-top: 1px solid #e2e8f0; margin: 2em 0; }
