@@ -61,7 +61,7 @@ const Hero = ({ activeSection, setActiveSection }) => {
   const now = new Date();
   const start = new Date('2015-01-01'); // Use ISO format
   const exp = now.getFullYear() - start.getFullYear();
-  const patients = isNaN(exp) ? 5000 : exp * 500;
+  const patients = isNaN(exp) ? 25000 : exp * 1500;
 
 
   function handleMessage (){
